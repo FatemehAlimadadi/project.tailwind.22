@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer utilities{
+    .menu_1 {
+        width: 50px;
+        align-self: center;
+        justify-self: start;
+        padding-left: 10px;
+    }
+    .menu_2 {
+        width: 70px;
+        align-self: center;
+        justify-self: end;
+    }
+    .menu_3 {
+        width: inherit;
+        display: block;
+        align-self: center;
+        font-size: 15px;
+        text-shadow: 0px 0px 5px black;
+    }
+}
+@layer utilities{
+    .circle {
+        width: 20px;
+        height: 20px;
+        background-color: white;
+        border-radius: 100%;
+    }
+}
